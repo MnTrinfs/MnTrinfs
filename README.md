@@ -6,7 +6,6 @@
 [![LinkedIn](https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?logo=linkedin-white&logoColor=fff)](https://www.linkedin.com/in/nguynngcminhtr7)
 [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://www.youtube.com/@davidnguyen7897)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?logo=gmail&logoColor=white)](mailto:bthong45@gmail.com)
-[![X](https://img.shields.io/badge/X-%23000000.svg?logo=X&logoColor=white)](#)
 
 I am a Telecommunications and Electronics graduate from the University of Science, Ho Chi Minh City (VNU-HCMUS). 
 With **1 year of hands-on experience in Data Center Operations at Alibaba Infrastructure**, I specialize in hardware lifecycle management, environmental infrastructure monitoring, and strict SLA-driven incident resolution. I am passionate about scaling infrastructure, system administration, and transition paths toward DevOps. 
